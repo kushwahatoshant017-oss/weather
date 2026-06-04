@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: weathersphere
+  labels:
+    name: weathersphere
+    environment: production
+    app: weathersphere

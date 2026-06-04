@@ -1,0 +1,32 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: weathersphere-config
+  namespace: weathersphere
+  labels:
+    app: weathersphere
+data:
+  NODE_ENV: "production"
+  PORT: "4000"
+  HOST: "0.0.0.0"
+  DATABASE_HOST: "weathersphere-postgres"
+  DATABASE_PORT: "5432"
+  DATABASE_NAME: "weathersphere"
+  REDIS_HOST: "weathersphere-redis"
+  REDIS_PORT: "6379"
+  JWT_EXPIRES_IN: "15m"
+  JWT_REFRESH_EXPIRES_IN: "7d"
+  JWT_ISSUER: "WeatherSphere"
+  BCRYPT_SALT_ROUNDS: "12"
+  OPEN_METEO_BASE_URL: "https://api.open-meteo.com/v1"
+  CORS_ORIGIN: "https://weathersphere.com"
+  LOG_LEVEL: "info"
+  LOG_FILE_PATH: "logs/app.log"
+  SWAGGER_ENABLED: "false"
+  SWAGGER_PATH: "/api/docs"
+  RATE_LIMIT_WINDOW_MS: "900000"
+  RATE_LIMIT_MAX_REQUESTS: "100"
+  SMTP_HOST: "smtp.gmail.com"
+  SMTP_PORT: "587"
+  EMAIL_FROM: "noreply@weathersphere.com"
+  COOKIE_SECRET: ""

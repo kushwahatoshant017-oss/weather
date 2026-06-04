@@ -1,0 +1,768 @@
+2026-06-03 10:05:05:55 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"Network error"}
+2026-06-03 10:05:05:55 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"All providers failed"}
+2026-06-03 10:11:04:114 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"Network error"}
+2026-06-03 10:11:05:115 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"All providers failed"}
+2026-06-03 10:51:58:5158 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"Network error"}
+2026-06-03 10:51:58:5158 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"All providers failed"}
+2026-06-03 10:55:18:5518 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 10:55:18:5518 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 10:55:18:5518 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:19:5519 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:19:5519 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:20:5520 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:20:5520 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:20:5520 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:20:5520 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:20:5520 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:20:5520 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:20:5520 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:20:5520 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:20:5520 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:20:5520 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:20:5520 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:20:5520 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:20:5520 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:20:5520 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:20:5520 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:20:5520 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:20:5520 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:20:5520 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:20:5520 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:20:5520 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:20:5520 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:21:5521 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:21:5521 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:21:5521 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:21:5521 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:21:5521 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:21:5521 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:21:5521 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:21:5521 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:21:5521 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:21:5521 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:21:5521 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:21:5521 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:21:5521 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:21:5521 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:21:5521 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:21:5521 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:21:5521 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:21:5521 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:21:5521 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:21:5521 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:21:5521 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:21:5521 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:21:5521 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:22:5522 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:22:5522 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:22:5522 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:22:5522 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:22:5522 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:22:5522 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:22:5522 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:22:5522 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:22:5522 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:22:5522 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:23:5523 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:23:5523 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:23:5523 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:23:5523 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:23:5523 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:23:5523 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:23:5523 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:23:5523 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:23:5523 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:23:5523 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:23:5523 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:23:5523 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:23:5523 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:23:5523 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:23:5523 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:23:5523 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:23:5523 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:23:5523 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:24:5524 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:24:5524 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:24:5524 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:24:5524 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:24:5524 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:24:5524 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:24:5524 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:24:5524 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:24:5524 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:25:5525 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:25:5525 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:25:5525 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:25:5525 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:25:5525 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:25:5525 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:25:5525 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:25:5525 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:25:5525 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:26:5526 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:26:5526 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:26:5526 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:26:5526 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:26:5526 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:26:5526 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:26:5526 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:26:5526 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:26:5526 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:26:5526 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:26:5526 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:26:5526 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:26:5526 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:26:5526 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:26:5526 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:26:5526 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:26:5526 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:26:5526 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:27:5527 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:27:5527 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:27:5527 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:27:5527 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:27:5527 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 10:55:27:5527 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:27:5527 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:55:27:5527 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 10:55:27:5527 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 10:59:53:5953 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"Network error"}
+2026-06-03 10:59:53:5953 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"All providers failed"}
+2026-06-03 11:00:04:04 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"Network error"}
+2026-06-03 11:00:04:04 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"All providers failed"}
+2026-06-03 11:00:19:019 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"Network error"}
+2026-06-03 11:00:19:019 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"All providers failed"}
+2026-06-03 11:01:20:120 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 11:01:21:121 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:21:121 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:21:121 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:21:121 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:21:121 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:21:121 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:21:121 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:21:121 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:21:121 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:21:121 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:21:121 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:21:121 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:21:121 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:21:121 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:21:121 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:21:121 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:21:121 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:21:121 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:22:122 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:22:122 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:22:122 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:22:122 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:22:122 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:22:122 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:22:122 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:22:122 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:22:122 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:23:123 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:23:123 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:23:123 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:23:123 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:23:123 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:23:123 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:24:124 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:24:124 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:24:124 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:25:125 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:01:25:125 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:01:25:125 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:01:25:125 [31merror[39m: [31mFailed to connect to database[39m {"error":{"name":"PrismaClientInitializationError","clientVersion":"5.22.0","errorCode":"P1001"}}
+2026-06-03 11:02:09:29 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 11:02:09:29 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:09:29 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:09:29 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:09:29 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:09:29 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:09:29 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:09:29 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:09:29 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:09:29 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:09:29 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:09:29 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:09:29 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:10:210 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:10:210 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:10:210 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:10:210 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:10:210 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:10:210 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:10:210 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:10:210 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:10:210 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:11:211 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:11:211 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:11:211 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:11:211 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:11:211 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:11:211 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:11:211 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:11:211 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:11:211 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:12:212 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:12:212 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:12:212 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:13:213 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:13:213 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:13:213 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:13:213 [31merror[39m: [31mFailed to connect to database[39m {"error":{"name":"PrismaClientInitializationError","clientVersion":"5.22.0","errorCode":"P1001"}}
+2026-06-03 11:02:49:249 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 11:02:49:249 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 11:02:49:249 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:49:249 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:49:249 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:49:249 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:49:249 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:49:249 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:50:250 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:50:250 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:50:250 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:50:250 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:50:250 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:50:250 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:50:250 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:50:250 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:50:250 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:50:250 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:50:250 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:50:250 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:50:250 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:50:250 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:50:250 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:50:250 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:50:250 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:50:250 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:50:250 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:50:250 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:50:250 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:50:250 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:50:250 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:50:250 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:50:250 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:50:250 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:50:250 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:50:250 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:50:250 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:50:250 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:51:251 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:51:251 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:51:251 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:51:251 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:51:251 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:51:251 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:51:251 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:51:251 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:51:251 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:51:251 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:51:251 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:51:251 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:51:251 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:51:251 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:51:251 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:51:251 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:51:251 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:51:251 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:52:252 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:52:252 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:52:252 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:52:252 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:52:252 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:52:252 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:52:252 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:52:252 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:52:252 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:52:252 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:52:252 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:52:252 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:53:253 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:53:253 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:53:253 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:53:253 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:53:253 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:53:253 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:54:254 [31merror[39m: [31mFailed to connect to database (non-fatal)[39m {"error":"Can't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`."}
+2026-06-03 11:02:54:254 [31merror[39m: [31mFailed to connect to database (non-fatal)[39m {"error":"Can't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`."}
+2026-06-03 11:02:54:254 [32minfo[39m: [32mDatabase connected[39m 
+2026-06-03 11:02:54:254 [32minfo[39m: [32mDatabase connected[39m 
+2026-06-03 11:02:54:254 [32minfo[39m: [32mWeatherSphere API running on http://localhost:4000[39m 
+2026-06-03 11:02:54:254 [32minfo[39m: [32mEnvironment: development[39m 
+2026-06-03 11:02:54:254 [32minfo[39m: [32mSwagger docs: http://localhost:4000/api/docs[39m 
+2026-06-03 11:02:54:254 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:54:254 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:54:254 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:54:254 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:54:254 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:54:254 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:55:255 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:55:255 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:55:255 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:56:256 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:56:256 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:56:256 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:56:256 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:56:256 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:56:256 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:57:257 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:57:257 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:57:257 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:58:258 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:58:258 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:58:258 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:02:59:259 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:02:59:259 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:02:59:259 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:00:30 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:00:30 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:00:30 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:01:31 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:01:31 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:01:31 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:02:32 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:02:32 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:02:32 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:04:34 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:04:34 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:04:34 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:05:35 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:05:35 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:05:35 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:06:36 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:06:36 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:06:36 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:07:37 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:07:37 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:07:37 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:09:39 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:09:39 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:09:39 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:10:310 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:10:310 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:10:310 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:12:312 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:12:312 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:12:312 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:13:313 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:13:313 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:13:313 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:15:315 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:15:315 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:15:315 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:16:316 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:16:316 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:16:316 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:18:318 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:18:318 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:18:318 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:19:319 [35mhttp[39m: [35m::1 - - [03/Jun/2026:05:18:19 +0000] "GET /health HTTP/1.1" 200 116 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"[39m 
+2026-06-03 11:03:19:319 [35mhttp[39m: [35m::1 - - [03/Jun/2026:05:18:19 +0000] "GET /favicon.ico HTTP/1.1" 404 104 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36"[39m 
+2026-06-03 11:03:20:320 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:20:320 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:20:320 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:21:321 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:21:321 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:21:321 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:23:323 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:23:323 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:23:323 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:25:325 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:25:325 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:25:325 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:27:327 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:27:327 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:27:327 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:29:329 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:29:329 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:29:329 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:31:331 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:31:331 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:31:331 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:33:333 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:33:333 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:33:333 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:35:335 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:35:335 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:35:335 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:37:337 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:37:337 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:37:337 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:39:339 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:39:339 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:39:339 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:41:341 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:41:341 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:41:341 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:43:343 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:43:343 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:43:343 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:45:345 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:45:345 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:45:345 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:47:347 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:47:347 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:47:347 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:49:349 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:49:349 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:49:349 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:51:351 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:51:351 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:51:351 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:53:353 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:53:353 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:53:353 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:55:355 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:55:355 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:55:355 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:57:357 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:57:357 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:57:357 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:03:59:359 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:03:59:359 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:03:59:359 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:01:41 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:01:41 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:01:41 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:03:43 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:03:43 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:03:43 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:05:45 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:05:45 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:05:45 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:07:47 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:07:47 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:07:47 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:09:49 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:09:49 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:09:49 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:11:411 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:11:411 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:11:411 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:13:413 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:13:413 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:13:413 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:15:415 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:15:415 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:15:415 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:17:417 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:17:417 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:17:417 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:19:419 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:19:419 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:19:419 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:21:421 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:21:421 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:21:421 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:23:423 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:23:423 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:23:423 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:25:425 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:25:425 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:25:425 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:27:427 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:27:427 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:27:427 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:29:429 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:29:429 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:29:429 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:31:431 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:31:431 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:31:431 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:33:433 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:33:433 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:33:433 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:35:435 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:35:435 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:35:435 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:37:437 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:37:437 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:37:437 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:39:439 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:39:439 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:39:439 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:41:441 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:41:441 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:41:441 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:43:443 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:43:443 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:43:443 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:45:445 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:45:445 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:45:445 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:47:447 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:47:447 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:47:447 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:49:449 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:49:449 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:49:449 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:51:451 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:51:451 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:51:451 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:53:453 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:53:453 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:53:453 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:55:455 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:55:455 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:55:455 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:57:457 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:57:457 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:57:457 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:04:59:459 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:04:59:459 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:04:59:459 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:01:51 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:01:51 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:01:51 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:03:53 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:03:53 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:03:53 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:05:55 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:05:55 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:05:55 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:07:57 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:07:57 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:07:57 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:09:59 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:09:59 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:09:59 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:11:511 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:11:511 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:11:511 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:13:513 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:13:513 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:13:513 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:16:516 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:16:516 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:16:516 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:18:518 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:18:518 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:18:518 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:20:520 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:20:520 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:20:520 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:22:522 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:22:522 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:22:522 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:24:524 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:24:524 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:24:524 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 11:05:26:526 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 11:05:26:526 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 11:05:26:526 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:05:85 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:08:05:85 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:05:85 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:05:85 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:05:85 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:05:85 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:05:85 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:05:85 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:05:85 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:05:85 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:06:86 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:06:86 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:06:86 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:06:86 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:06:86 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:06:86 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:06:86 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:06:86 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:06:86 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:06:86 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:06:86 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:06:86 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:07:87 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:07:87 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:07:87 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:07:87 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:07:87 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:07:87 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:08:88 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:08:88 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:08:88 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:08:88 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:08:88 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:08:88 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:09:89 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:09:89 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:09:89 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:09:89 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:09:89 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:09:89 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:09:89 [31merror[39m: [31mFailed to connect to database (non-fatal)[39m {"error":"Can't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`."}
+2026-06-03 14:08:09:89 [32minfo[39m: [32mDatabase connected[39m 
+2026-06-03 14:08:09:89 [32minfo[39m: [32mWeatherSphere API running on http://localhost:4000[39m 
+2026-06-03 14:08:09:89 [32minfo[39m: [32mEnvironment: development[39m 
+2026-06-03 14:08:09:89 [32minfo[39m: [32mSwagger docs: http://localhost:4000/api/docs[39m 
+2026-06-03 14:08:10:810 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:10:810 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:10:810 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:11:811 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:11:811 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:11:811 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:11:811 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:11:811 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:11:811 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:12:812 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:12:812 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:12:812 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:13:813 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:13:813 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:13:813 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:14:814 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:14:814 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:14:814 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:15:815 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:15:815 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:15:815 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:16:816 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:16:816 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:16:816 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:17:817 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:17:817 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:17:817 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:18:818 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:18:818 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:18:818 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:20:820 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:20:820 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:20:820 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:21:821 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:21:821 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:21:821 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:22:822 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:22:822 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:22:822 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:23:823 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:23:823 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:23:823 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:25:825 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:25:825 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:25:825 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:26:826 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:26:826 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:26:826 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:28:828 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:28:828 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:28:828 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:29:829 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:29:829 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:29:829 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:08:31:831 [31merror[39m: [31mRedis connection error[39m {"error":""}
+2026-06-03 14:08:31:831 [33mwarn[39m: [33mRedis connection closed[39m 
+2026-06-03 14:08:31:831 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:11:50:1150 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:11:54:1154 [31merror[39m: [31mFailed to connect to database (non-fatal)[39m {"error":"Can't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`."}
+2026-06-03 14:11:54:1154 [32minfo[39m: [32mDatabase connected[39m 
+2026-06-03 14:11:54:1154 [32minfo[39m: [32mWeatherSphere API running on http://localhost:4000[39m 
+2026-06-03 14:11:54:1154 [32minfo[39m: [32mEnvironment: development[39m 
+2026-06-03 14:11:54:1154 [32minfo[39m: [32mSwagger docs: http://localhost:4000/api/docs[39m 
+2026-06-03 14:13:15:1315 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:13:19:1319 [31merror[39m: [31mFailed to connect to database (non-fatal)[39m {"error":"Can't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`."}
+2026-06-03 14:13:19:1319 [32minfo[39m: [32mDatabase connected[39m 
+2026-06-03 14:13:19:1319 [32minfo[39m: [32mWeatherSphere API running on http://localhost:4000[39m 
+2026-06-03 14:13:19:1319 [32minfo[39m: [32mEnvironment: development[39m 
+2026-06-03 14:13:19:1319 [32minfo[39m: [32mSwagger docs: http://localhost:4000/api/docs[39m 
+2026-06-03 14:14:11:1411 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:14:15:1415 [31merror[39m: [31mFailed to connect to database (non-fatal)[39m {"error":"Can't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`."}
+2026-06-03 14:14:15:1415 [32minfo[39m: [32mDatabase connected[39m 
+2026-06-03 14:14:15:1415 [32minfo[39m: [32mWeatherSphere API running on http://localhost:4000[39m 
+2026-06-03 14:14:15:1415 [32minfo[39m: [32mEnvironment: development[39m 
+2026-06-03 14:14:15:1415 [32minfo[39m: [32mSwagger docs: http://localhost:4000/api/docs[39m 
+2026-06-03 14:26:49:2649 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:26:58:2658 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:27:07:277 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:27:16:2716 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"Network error"}
+2026-06-03 14:27:16:2716 [31merror[39m: [31mOpen-Meteo API error, falling back to OpenWeatherMap[39m {"error":"All providers failed"}
+2026-06-03 14:30:08:308 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:30:13:3013 [31merror[39m: [31mFailed to connect to database (non-fatal)[39m {"error":"Can't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`."}
+2026-06-03 14:30:13:3013 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:30:13:3013 [33mwarn[39m: [33mRedis is not available — operating without cache[39m 
+2026-06-03 14:30:13:3013 [33mwarn[39m: [33mRedis unavailable — caching disabled, app continues without cache[39m 
+2026-06-03 14:30:13:3013 [32minfo[39m: [32mWeatherSphere API running on http://localhost:4000[39m 
+2026-06-03 14:30:13:3013 [32minfo[39m: [32mEnvironment: development[39m 
+2026-06-03 14:30:13:3013 [32minfo[39m: [32mSwagger docs: http://localhost:4000/api/docs[39m 
+2026-06-03 14:30:13:3013 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:30:13:3013 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:30:14:3014 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:30:15:3015 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:30:16:3016 [33mwarn[39m: [33mRedis unavailable after 5 retries — operating without cache[39m 
+2026-06-03 14:30:31:3031 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:30:36:3036 [31merror[39m: [31mFailed to connect to database (non-fatal)[39m {"error":"Can't reach database server at `localhost:5432`\n\nPlease make sure your database server is running at `localhost:5432`."}
+2026-06-03 14:30:36:3036 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:30:36:3036 [33mwarn[39m: [33mRedis is not available — operating without cache[39m 
+2026-06-03 14:30:36:3036 [33mwarn[39m: [33mRedis unavailable — caching disabled, app continues without cache[39m 
+2026-06-03 14:30:36:3036 [32minfo[39m: [32mWeatherSphere API running on http://localhost:4000[39m 
+2026-06-03 14:30:36:3036 [32minfo[39m: [32mEnvironment: development[39m 
+2026-06-03 14:30:36:3036 [32minfo[39m: [32mSwagger docs: http://localhost:4000/api/docs[39m 
+2026-06-03 14:30:36:3036 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:30:36:3036 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:30:37:3037 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:30:38:3038 [32minfo[39m: [32mRedis reconnecting...[39m 
+2026-06-03 14:30:39:3039 [33mwarn[39m: [33mRedis unavailable after 5 retries — operating without cache[39m 
+2026-06-03 14:30:44:3044 [33mwarn[39m: [33mOpen-Meteo failed for current weather, trying next provider[39m {"error":"Network error"}
+2026-06-03 14:30:44:3044 [33mwarn[39m: [33mOpen-Meteo failed for current weather, trying next provider[39m {"error":"All providers failed"}
+2026-06-03 14:30:44:3044 [33mwarn[39m: [33mOpenWeatherMap failed for current weather, trying next provider[39m {"error":"All providers failed"}
+2026-06-03 14:30:44:3044 [31merror[39m: [31mAll weather providers failed for current weather[39m {"errors":"Open-Meteo: All providers failed; OpenWeatherMap: All providers failed; WeatherAPI: All providers failed"}
+2026-06-03 14:30:58:3058 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:31:07:317 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:31:16:3116 [32minfo[39m: [32mSwagger docs available at /api/docs[39m 
+2026-06-03 14:31:24:3124 [33mwarn[39m: [33mOpen-Meteo failed for current weather, trying next provider[39m {"error":"Network error"}
+2026-06-03 14:31:24:3124 [33mwarn[39m: [33mOpen-Meteo failed for current weather, trying next provider[39m {"error":"All providers failed"}
+2026-06-03 14:31:24:3124 [33mwarn[39m: [33mOpenWeatherMap failed for current weather, trying next provider[39m {"error":"All providers failed"}
+2026-06-03 14:31:24:3124 [31merror[39m: [31mAll weather providers failed for current weather[39m {"errors":"Open-Meteo: All providers failed; OpenWeatherMap: All providers failed; WeatherAPI: All providers failed"}
